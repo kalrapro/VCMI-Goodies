@@ -1,0 +1,8 @@
+{
+	"name" : "Rock Soundtrack",
+	"description" : "Coloană sonoră originală rock/metal, generată cu Lyria: meniu, 4 piese de luptă, 3 teme pentru tura adversarilor, 9 terenuri, 9 orașe, victorie și înfrângere.",
+	"version" : "1.0.1",
+	"author" : "kalrapro",
+	"modType" : "Music",
+	"compatibility" : { "min" : "1.4.0" }
+}
